@@ -63,16 +63,20 @@ korean-style 로 docs/설계.md 를 다듬고, 바꾼 곳을 표로 보여줘.
 Claude Code (모든 프로젝트에서 사용)
 
 ```bash
-gh repo clone lattetouille/korean-style ~/.claude/skills/korean-style
+gh repo clone sosohagae/korean-style ~/.claude/skills/korean-style
 ```
 
 Codex
 
 ```bash
-gh repo clone lattetouille/korean-style ~/.codex/skills/korean-style
+gh repo clone sosohagae/korean-style ~/.codex/skills/korean-style
 ```
 
 업데이트는 설치한 폴더에서 `git pull`을 실행합니다.
+
+## 만든 방식
+
+규칙과 설명서는 AI(Claude)와 함께 정리했습니다.
 
 ## 출처
 
